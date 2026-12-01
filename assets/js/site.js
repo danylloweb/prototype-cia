@@ -233,20 +233,20 @@
     });
   }
 
-  function renderBlackFridayBar() {
+  function renderTBTBar() {
     var header = d.querySelector(".site-header");
-    if (!header || d.querySelector(".bf-strip")) return;
+    if (!header || d.querySelector(".tbt-strip")) return;
 
     var bar = d.createElement("aside");
-    bar.className = "bf-strip";
-    bar.setAttribute("aria-label", "Oferta Black Friday");
+    bar.className = "tbt-strip";
+    bar.setAttribute("aria-label", "Oferta TBT");
     bar.innerHTML =
-      '<div class="bf-strip-inner">' +
-        '<span class="bf-strip-label">BLACK FRIDAY</span>' +
-        '<span class="bf-strip-copy">ZERO Taxa de Matrícula · 1ª mensalidade R$ 19,99 · Pague 12 meses e ganhe 13 meses e mais</span>' +
-        '<a class="bf-strip-cta" href="planos.html#planos" data-cta="black_friday_click">Ver planos <span aria-hidden="true">→</span></a>' +
+      '<div class="tbt-strip-inner">' +
+        '<span class="tbt-strip-label">TBT CIA</span>' +
+        '<span class="tbt-strip-copy">2026 com valor de 2024</span>' +
+        '<a class="tbt-strip-cta" href="planos.html#planos" data-cta="tbt_click">Ver planos <span aria-hidden="true">→</span></a>' +
       '</div>';
-    d.body.classList.add("has-bf-campaign");
+    d.body.classList.add("has-tbt-campaign");
     d.body.insertBefore(bar, header);
   }
 
@@ -259,15 +259,15 @@
     var priceOld = item.old ? '<span class="old">' + esc(item.old) + '</span>' : '';
     var priceSmall = item.unit ? '<small>' + esc(item.unit) + '</small>' : '';
     var note = item.note ? esc(item.note).replace(" • ", " •<br>") : '';
-    var isBlackFriday = item.key === "vip" || item.key === "anual-plus";
-    var installmentPrice = isBlackFriday && String(item.price || "").match(/^(.*?)\s*R\$\s*([\d.,]+)$/);
+    var isTBT = item.key === "vip" || item.key === "anual-plus";
+    var installmentPrice = isTBT && String(item.price || "").match(/^(.*?)\s*R\$\s*([\d.,]+)$/);
     var price = installmentPrice
       ? '<span class="plan-price-main"><span class="plan-price-prefix">' + esc(installmentPrice[1]) + '</span><span class="plan-price-amount">R$' + esc(installmentPrice[2]) + '</span></span>'
       : esc(item.price);
     return el(
-      '<article class="plan' + (item.featured ? ' featured' : '') + (isBlackFriday ? ' bf-plan' : '') + ' reveal">' +
+      '<article class="plan' + (item.featured ? ' featured' : '') + (isTBT ? ' tbt-plan' : '') + ' reveal">' +
         (item.featured ? '<span class="ribbon">Mais escolhido</span>' : '') +
-        (isBlackFriday ? '<span class="bf-plan-tag">Black Friday</span>' : '') +
+        (isTBT ? '<span class="tbt-plan-tag">TBT</span>' : '') +
         '<h3>' + esc(item.name) + '</h3><p class="plan-desc">' + esc(item.desc) + '</p>' +
         '<div class="plan-price' + (installmentPrice ? ' has-installment' : '') + '">' + price + priceSmall + priceOld + '</div>' +
         (note ? '<div class="plan-note">' + note + '</div>' : '') +
@@ -343,7 +343,7 @@
   }
 
   function init() {
-    renderBlackFridayBar(); renderBrand(); renderUnits(); renderPlans(); applyOffer(); renderHours(); injectSchema(); initPopups();
+    renderTBTBar(); renderBrand(); renderUnits(); renderPlans(); applyOffer(); renderHours(); injectSchema(); initPopups();
   }
   d.readyState !== "loading" ? init() : d.addEventListener("DOMContentLoaded", init);
 })(window, document);
