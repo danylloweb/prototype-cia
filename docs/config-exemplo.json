@@ -57,7 +57,7 @@
         "phone": "(81) 98943-1738",
         "whatsapp": "558186049894",
         "group": 3,
-        "priceFrom": "R$19,99  + 11x de R$ 109,90",
+        "priceFrom": "12x de R$ 100,00",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -83,7 +83,7 @@
         "phone": "(81) 98943-8592",
         "whatsapp": "558186049894",
         "group": 3,
-        "priceFrom": "R$19,99  + 11x de R$ 109,90",
+        "priceFrom": "12x de R$ 100,00",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -106,7 +106,7 @@
         "phone": "(81) 98944-4888",
         "whatsapp": "558186049894",
         "group": 3,
-        "priceFrom": "R$19,99  + 11x de R$ 109,90",
+        "priceFrom": "12x de R$ 100,00",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -130,7 +130,7 @@
         "phone": "(81) 98697-7782",
         "whatsapp": "558186049894",
         "group": 2,
-        "priceFrom": "R$19,99  + 11x de R$ 99,90",
+        "priceFrom": "12x de R$89,99",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -155,7 +155,7 @@
         "phone": "(81) 98943-8666",
         "whatsapp": "558186049894",
         "group": 2,
-        "priceFrom": "R$19,99  + 11x de R$ 99,90",
+        "priceFrom": "12x de R$89,99",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -180,7 +180,7 @@
         "phone": "(81) 98943-8666",
         "whatsapp": "558186049894",
         "group": 2,
-        "priceFrom": "R$19,99  + 11x de R$ 99,90",
+        "priceFrom": "12x de R$89,99",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -205,7 +205,7 @@
         "phone": "(81) 98943-8666",
         "whatsapp": "558186049894",
         "group": 2,
-        "priceFrom": "R$19,99  + 11x de R$ 99,90",
+        "priceFrom": "12x de R$89,99",
         "matricula": "R$ 50,00",
         "experimentalDays": 3,
         "neighborhoodsServed": [
@@ -692,12 +692,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Melhor custo-benefício para acesso total",
-              "price": "R$19,99  + 11x de R$ 109,90",
+              "price": "12x de R$ 100,00",
               "unit": "",
               "old": "R$ 1.318,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -712,22 +712,20 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
+               
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -743,9 +741,7 @@
                 "Aulas coletivas",
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
-                "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Cadeira de massagem"
               ]
             }
           ]
@@ -787,12 +783,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Melhor custo-benefício para acesso total",
-              "price": "R$19,99  + 11x de R$ 109,90",
+              "price": "12x de R$ 100,00",
               "unit": "",
               "old": "R$ 1.318,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -807,22 +803,20 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
+               
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -838,9 +832,7 @@
                 "Aulas coletivas",
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
-                "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Cadeira de massagem"
               ]
             }
           ]
@@ -882,12 +874,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Melhor custo-benefício para acesso total",
-              "price": "R$19,99  + 11x de R$ 109,90",
+              "price": "12x de R$ 100,00",
               "unit": "",
               "old": "R$ 1.318,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -902,22 +894,20 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
+               
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -933,9 +923,7 @@
                 "Aulas coletivas",
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
-                "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Cadeira de massagem"
               ]
             }
           ]
@@ -977,12 +965,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Melhor custo-benefício para acesso total",
-              "price": "R$19,99  + 11x de R$ 109,90",
+              "price": "12x de R$ 89,99",
               "unit": "",
               "old": "R$ 1.318,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -997,22 +985,20 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
+               
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1028,10 +1014,7 @@
                 "Aulas coletivas",
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
-                "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Cadeira de massagem"
               ]
             }
           ]
@@ -1068,12 +1051,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 99,90",
+              "price": "12x de R$89,99",
               "unit": "",
               "old": "R$ 1.198,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1088,21 +1071,19 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1119,9 +1100,7 @@
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
                 "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Benefício de convidar um amigo por semana:"
               ]
             }
           ]
@@ -1158,12 +1137,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 99,90",
+              "price": "12x de R$89,99",
               "unit": "",
               "old": "R$ 1.198,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1178,21 +1157,19 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1209,9 +1186,7 @@
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
                 "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Benefício de convidar um amigo por semana:"
               ]
             }
           ]
@@ -1248,12 +1223,12 @@
               "key": "vip",
               "name": "Anual VIP",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 99,90",
+              "price": "12x de R$89,99",
               "unit": "",
               "old": "R$ 1.198,80",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": true,
-              "cta": "Quero o Anual VIP Black",
+              "cta": "Quero o Anual VIP TBT",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1268,21 +1243,20 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "1º Mês de Cadeira de massagem","Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Acesso a TODAS as 7 unidades"
+
               ]
             },
             {
               "key": "anual-plus",
               "name": "Anual VIP Plus",
               "desc": "Plano anual com melhor custo-benefício",
-              "price": "R$19,99  + 11x de R$ 129,99",
+              "price": "12x de R$ 119,99",
               "unit": "",
               "old": "R$ 1.620,00",
-              "note": "ZERO Taxa de Matrícula • 1ª mensalidade R$19,99",
+              "note": "Taxa de Matrícula R$50,00",
               "featured": false,
-              "cta": "Quero o Anual VIP Black Plus",
+              "cta": "Quero o Anual VIP TBT Plus",
               "badges": [
                 {
                   "t": "Compromete limite do cartão",
@@ -1299,9 +1273,7 @@
                 "Artes marciais",
                 "Acesso a TODAS as 7 unidades",
                 "Cadeira de massagem",
-                "Benefício de convidar um amigo por semana:",
-                "Presentei um amigo no 1º Mês(sem ser aluno) ",
-                "Pague 12 meses e ganhe 13 meses"
+                "Benefício de convidar um amigo por semana:"
               ]
             }
           ]
