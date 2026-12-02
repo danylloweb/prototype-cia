@@ -97,6 +97,23 @@ test("telefone preenchido antes da abertura do quiz também é validado", () => 
   assert.match(f.error.textContent, /inválido/);
 });
 
+test("agendamento oferece apenas quarta a sexta e rejeita terça", () => {
+  const context = {};
+  vm.runInNewContext(extract("  var LEAD_DAYS", "  // Resolve o id numérico"), context);
+
+  assert.deepEqual(Array.from(context.LEAD_DAYS, day => day[0]), ["quarta", "quinta", "sexta"]);
+  assert.match(context.leadDayOptionsHTML(), /Quarta-feira/);
+  assert.doesNotMatch(context.leadDayOptionsHTML(), /Terça-feira|terca/);
+  assert.equal(context.nextDateFor("terca"), "");
+
+  for (const day of ["quarta", "quinta", "sexta"]) {
+    const [year, month, date] = context.nextDateFor(day).split("-").map(Number);
+    const nextDate = new Date(year, month - 1, date);
+    assert.equal(nextDate.getDay(), { quarta: 3, quinta: 4, sexta: 5 }[day]);
+  }
+  assert.equal((source.match(/leadDayOptionsHTML\(\)/g) || []).length, 3);
+});
+
 test("ambos os resultados usam o mesmo envio e endpoint", async () => {
   const calls = [];
   let closed = 0;
