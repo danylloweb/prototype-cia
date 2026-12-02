@@ -255,8 +255,8 @@
     "experimental": {
       "days": 3,
       "conceptDays": 1,
-      "validDays": "Terça a sexta",
-      "note": "Válida apenas de terça a sexta, sem compromisso. Agendar até 1h antes do fechamento."
+      "validDays": "Quarta a sexta",
+      "note": "Válida apenas de quarta a sexta, sem compromisso. Agendar até 1h antes do fechamento."
     },
     "popups": [
       {

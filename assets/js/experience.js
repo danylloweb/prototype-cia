@@ -140,8 +140,12 @@
   function qesc(s) { return (s == null ? "" : String(s)).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
 
   /* ---------- Captura de lead (quiz -> painel Sales) ---------- */
-  var LEAD_DAY = { terca: 2, quarta: 3, quinta: 4, sexta: 5 };
+  var LEAD_DAYS = [["quarta","Quarta-feira"],["quinta","Quinta-feira"],["sexta","Sexta-feira"]];
+  var LEAD_DAY = { quarta: 3, quinta: 4, sexta: 5 };
   var LEAD_TIME = { manha: "08:00", tarde: "14:00", noite: "19:00" };
+  function leadDayOptionsHTML() {
+    return LEAD_DAYS.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("");
+  }
   function leadFieldsHTML() {
     return '<div class="quiz-lead">' +
       '<div class="quiz-lead-title">Quase lá! 🧡<span>Pra gente te receber pelo nome e guardar o seu horário.</span></div>' +
@@ -381,7 +385,7 @@
           '<div id="quizUnitPick" style="display:none"><label>Onde quer treinar?</label><select class="quiz-unit">' + unitOpts + '</select></div>' +
         '</div>' +
         '<div class="quiz-field"><label>Melhor dia para sua aula experimental</label><select class="quiz-day">' +
-          [["terca","Terça-feira"],["quarta","Quarta-feira"],["quinta","Quinta-feira"],["sexta","Sexta-feira"]].map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("") + '</select></div>' +
+          leadDayOptionsHTML() + '</select></div>' +
         '<div class="quiz-field"><label>Qual período?</label><select class="quiz-period">' +
           [["manha","Manhã — 7h às 11h"],["tarde","Tarde — 12h às 18h"],["noite","Noite — 19h às 22h"]].map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("") + '</select></div>' +
         '<button type="button" class="btn-quiz" id="quizGo" disabled>' + WA + ' Agendar Agora</button>' +
@@ -478,7 +482,7 @@
           leadFieldsHTML() +
           '<div class="quiz-field"><label>Onde quer treinar?</label><select class="quiz-unit">' + unitOpts + '</select></div>' +
           '<div class="quiz-field"><label>Melhor dia para sua aula experimental</label><select class="quiz-day">' +
-            [["terca","Terça-feira"],["quarta","Quarta-feira"],["quinta","Quinta-feira"],["sexta","Sexta-feira"]].map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("") + '</select></div>' +
+            leadDayOptionsHTML() + '</select></div>' +
           '<div class="quiz-field"><label>Qual período?</label><select class="quiz-period">' +
             [["manha","Manhã — 7h às 11h"],["tarde","Tarde — 12h às 18h"],["noite","Noite — 19h às 22h"]].map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("") + '</select></div>' +
           '<button type="button" class="btn-quiz" id="quizGo" disabled>' + WA + ' Agendar meus 3 dias grátis</button>' +

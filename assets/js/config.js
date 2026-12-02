@@ -141,7 +141,7 @@ window.CDC_DEFAULT_CONFIG = {
   conceptExtraModalities: ["Spinning", "Yoga", "Cross", "Hyrox"],
   totalpass: { "concept-casa-caiada": "TP4", "ouro-preto": "TP3", "peixinhos": "TP3", "avenida-norte": "TP3", "agua-fria": "TP1+", "afogados": "TP1+", "areias": "TP1+" },
   acceptsWellhub: false,
-  experimental: { days: 3, conceptDays: 1, validDays: "Terça a sexta", note: "Válida apenas de terça a sexta, sem compromisso. Agendar até 1h antes do fechamento." },
+  experimental: { days: 3, conceptDays: 1, validDays: "Quarta a sexta", note: "Válida apenas de quarta a sexta, sem compromisso. Agendar até 1h antes do fechamento." },
 
   /* Popups / campanhas — gestão pelo admin */
   popups: [
