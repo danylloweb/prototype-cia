@@ -264,7 +264,7 @@
       w.location.href = url;
     }, 2400);
   }
-  function submitLead(info) {
+  function submitLead(info, opts) {
     try {
       var arr = JSON.parse(localStorage.getItem("cdc_leads") || "[]");
       arr.push(Object.assign({ t: Date.now() }, info));
@@ -295,9 +295,10 @@
         }
         return resp.json().then(function (payload) {
           var url = payload && payload.error === false && payload.data && payload.data.url;
-          if (url) {
+          if (url && (!opts || !opts.isValidUrl || opts.isValidUrl(url))) {
             loading.close();
-            showLeadSuccess(url);
+            if (opts && opts.onSuccess) opts.onSuccess(url);
+            else showLeadSuccess(url);
             return true;
           }
           console.error("Falha ao enviar agendamento: resposta inválida da API.");
@@ -640,8 +641,13 @@
   });
 
   function init() { applyUnit(); renderChips(); buildStickyBar(); counters(); }
-  d.readyState !== "loading" ? init() : d.addEventListener("DOMContentLoaded", init);
+  if (!d.body.hasAttribute("data-guest-registration")) {
+    d.readyState !== "loading" ? init() : d.addEventListener("DOMContentLoaded", init);
+  }
   // re-aplica após o site.js renderizar (unidades/oferta)
   w.addEventListener("load", function () { setTimeout(function () { applyUnit(); renderChips(); }, 120); });
-  w.CDC.exp = { openQuiz: openQuiz, openUnitPicker: openUnitPicker, openPartnerForm: openPartnerForm, applyUnit: applyUnit };
+  w.CDC.exp = {
+    openQuiz: openQuiz, openUnitPicker: openUnitPicker, openPartnerForm: openPartnerForm, applyUnit: applyUnit,
+    lead: { validPhone: validLeadPhone, bindFields: bindLeadFields, collect: collectLead, planRowIdFor: planRowIdFor, submit: submitLead }
+  };
 })(window, document);

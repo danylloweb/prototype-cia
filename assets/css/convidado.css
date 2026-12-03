@@ -1,0 +1,14 @@
+.guest-panel { max-width: 700px; }
+.guest-lead { background: none; border: 0; padding: 0; margin: 0; }
+.guest-lead .quiz-field { margin-bottom: 18px; }
+.guest-lead .quiz-field label { font-size: .88rem; }
+.guest-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.guest-optional { color: var(--text-soft); font-weight: 400; }
+.guest-error { color: #b91c1c; font-size: .88rem; font-weight: 600; }
+.guest-error:empty { display: none; }
+.guest-note { color: var(--text-soft); font-size: .82rem; margin: 14px 0 0; }
+.guest-body button:disabled { opacity: .6; cursor: not-allowed; }
+@media (max-width: 560px) {
+  .guest-row { grid-template-columns: 1fr; }
+  .guest-lead { padding: 0; }
+}

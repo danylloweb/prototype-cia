@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadastro de convidado | Cia do Corpo</title>
+<meta name="description" content="Cadastre-se como convidado para sua aula na Cia do Corpo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261201-tbt">
+<link rel="stylesheet" href="/assets/css/anamnese.css?v=20260815">
+<link rel="stylesheet" href="/assets/css/convidado.css?v=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+</head>
+<body class="an-body guest-body" data-guest-registration>
+<a class="skip-link" href="#guestForm">Pular para o formulário</a>
+<header class="an-header">
+  <div class="container an-header-in">
+    <a class="brand-logo" href="/"><img class="brand-img" src="/assets/img/LOGO-HORI-BRA.png" alt="Cia do Corpo"></a>
+    <a class="an-help" href="/contato">Preciso de ajuda</a>
+  </div>
+</header>
+<section class="an-hero">
+  <div class="container an-hero-in">
+    <div>
+      <span class="eyebrow">Bem-vindo à Cia</span>
+      <h1>Sua aula começa aqui</h1>
+      <p>Preencha seus dados para que nossa equipe possa receber você.</p>
+    </div>
+  </div>
+</section>
+<main class="an-main">
+  <div class="container">
+    <div class="an-panel guest-panel">
+      <h2 class="an-legend">Cadastro de convidado</h2>
+      <p class="an-legend-sub">Depois do cadastro, você seguirá para a ficha de anamnese.</p>
+      <noscript><p class="guest-error">Ative o JavaScript para fazer seu cadastro.</p></noscript>
+      <form id="guestForm" novalidate>
+        <div class="quiz-lead guest-lead">
+          <div class="field quiz-field">
+            <label for="guestName">Nome completo <span class="req">*</span></label>
+            <input id="guestName" class="quiz-lead-name" type="text" autocomplete="name" required>
+          </div>
+          <div class="guest-row">
+            <div class="field quiz-field">
+              <label for="guestPhone">WhatsApp <span class="req">*</span></label>
+              <input id="guestPhone" class="quiz-lead-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(81) 90000-0000" aria-describedby="quizPhoneError" required>
+              <span id="quizPhoneError" class="quiz-error" aria-live="polite"></span>
+            </div>
+            <div class="field quiz-field">
+              <label for="guestEmail">E-mail <span class="guest-optional">(opcional)</span></label>
+              <input id="guestEmail" class="quiz-lead-email" type="email" autocomplete="email" placeholder="voce@email.com">
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="guestUnit">Unidade <span class="req">*</span></label>
+          <select id="guestUnit" required><option value="">Selecione sua unidade</option></select>
+        </div>
+        <p id="guestError" class="guest-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="quizGo" disabled>Continuar para anamnese</button>
+        <p class="guest-note">Seus dados serão usados para preparar seu atendimento.</p>
+      </form>
+    </div>
+  </div>
+</main>
+<script src="/assets/js/config.js?v=20260825"></script>
+<script src="/assets/js/data-service.js?v=20261007" data-reload-on-first-load="false"></script>
+<script src="/assets/js/experience.js?v=20261203-guest"></script>
+<script src="/assets/js/convidado.js?v=1"></script>
+</body>
+</html>

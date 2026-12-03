@@ -150,7 +150,7 @@ unidade:
 ## Captura de leads (quiz → painel)
 
 O quiz pede nome + WhatsApp (e e-mail opcional) e
-envia `POST {meta.apiBase}/landing/register-trial` com o header
+envia `POST https://portalvendas.academiaciadocorpo.com/landing/register-trial` com o header
 `X-Landing-Token: {meta.landingToken}` e o corpo
 `{name, phone, email, plan_id, unit_id, interest, date, time}`:
 
@@ -158,9 +158,10 @@ envia `POST {meta.apiBase}/landing/register-trial` com o header
   no formulário de contato, passam pelo quiz e enviam ao mesmo endpoint.
 - O telefone deve ter 10 ou 11 dígitos, com DDD e sem começar por `55`;
   entradas inválidas bloqueiam o envio.
-- `meta.apiBase` e `meta.landingToken` vêm do config publicado. Sem eles ou
-  em caso de falha no envio, o quiz informa o erro e permite tentar novamente;
-  uma cópia do lead fica em `localStorage.cdc_leads`.
+- `meta.apiBase` e `meta.landingToken` vêm do config publicado. Em caso de
+  falha no envio, o quiz encaminha para o WhatsApp de vendas quando configurado
+  ou informa o erro e permite tentar novamente; uma cópia do lead fica em
+  `localStorage.cdc_leads`.
 - O redirecionamento ocorre somente após resposta bem-sucedida com
   `error: false` e `data.url`.
 - `unit_id` = `units[].dbId` (id numérico publicado pelo painel);
@@ -170,6 +171,20 @@ envia `POST {meta.apiBase}/landing/register-trial` com o header
   conforme o período.
 - IDs das unidades (`units[].id`) são chaves usadas por `plans.byUnit`,
   `totalpass` e URLs (`unidade.html?u=<id>`) — não renomear sem combinar.
+
+### Cadastro de convidado
+
+O link direto `/convidado` abre o formulário sem o quiz. O parâmetro opcional
+`?u=avenida-norte` seleciona a unidade ativa correspondente; o convidado pode
+alterá-la. Sem uma unidade válida, a escolha é obrigatória.
+
+O cadastro usa o mesmo envio do quiz, com o ID do Anual VIP da unidade,
+`interest: "Sou convidado e vim fazer minha aula"` e a data e hora locais no
+momento do envio. Após sucesso, abre a URL de anamnese retornada pela API.
+Se o envio falhar ou a configuração necessária estiver ausente, encaminha os
+dados ao WhatsApp de vendas; sem número configurado, mostra um erro para nova
+tentativa. O envio atual de ambos os fluxos usa o endpoint fixo
+`https://portalvendas.academiaciadocorpo.com/landing/register-trial`.
 
 ## Segurança
 
