@@ -98,6 +98,7 @@
       name: person.name, phone: person.phone, email: person.email,
       unit_id: unit.dbId, unit_slug: unit.id, plan_key: "vip",
       plan_id: lead.planRowIdFor(unit, "vip"),
+      visit: true,
       interest: "Sou convidado e vim fazer minha aula", date: when.date, time: when.time
     };
     button.dataset.submitting = "true";
