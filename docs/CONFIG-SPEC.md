@@ -104,7 +104,7 @@ unidade:
   "byUnit": {
     "avenida-norte": {
       "tierLabel": "Premium",
-      "includedText": "Av. Norte, Ouro Preto, Peixinhos, Areias",
+      "includedText": "Av. Norte, Ouro Preto, Peixinhos",
       "items": [
         {
           "key": "vip",
@@ -120,7 +120,7 @@ unidade:
             { "t": "Compromete limite do cartão", "c": "amber" },
             { "t": "120 dias de carência", "c": "blue" }
           ],
-          "features": ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 7 unidades"]
+          "features": ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 6 unidades"]
         }
       ]
     }
