@@ -63,9 +63,9 @@ test("todas as unidades usam os IDs informados, inclusive Casa Caiada", () => {
   const service = createService();
   const expected = {
     "Avenida Norte": 1, "Ouro Preto": 2, Peixinhos: 3, Afogados: 4,
-    "Água Fria": 5, "Bomba do Hemetério": 6, Areias: 7, "Cia Concept Casa Caiada": 8
+    "Água Fria": 5, "Bomba do Hemetério": 6, "Cia Concept Casa Caiada": 8
   };
-  assert.equal(service.units.length, 8);
+  assert.equal(service.units.length, 7);
   for (const [unit, id] of Object.entries(expected)) {
     assert.equal(service.buildPayload("Aluno", { unit }).unit_id, id);
     assert.equal(service.buildPayload("Funcionário", { unit, name: "Carlos" }).unit_id, id);
@@ -73,30 +73,30 @@ test("todas as unidades usam os IDs informados, inclusive Casa Caiada", () => {
 });
 
 test("aluno sem nome é anônimo; campos opcionais vazios são omitidos", () => {
-  const payload = createService().buildPayload("Aluno", { unit: "Areias", name: "  ", final_suggestion: "  " });
-  assert.deepEqual(plain(payload), { type: "aluno", name: "Aluno anônimo", unit_id: 7 });
+  const payload = createService().buildPayload("Aluno", { unit: "Afogados", name: "  ", final_suggestion: "  " });
+  assert.deepEqual(plain(payload), { type: "aluno", name: "Aluno anônimo", unit_id: 4 });
 });
 
 test("respostas não aplicáveis omitem as notas de atividades que o aluno não pratica", () => {
   const payload = createService().buildPayload("Aluno", {
-    unit: "Areias",
+    unit: "Afogados",
     rating_weight_training: "not_applicable",
     rating_group_classes: "not_applicable",
     rating_muay_thai: "not_applicable"
   });
-  assert.deepEqual(plain(payload), { type: "aluno", name: "Aluno anônimo", unit_id: 7 });
+  assert.deepEqual(plain(payload), { type: "aluno", name: "Aluno anônimo", unit_id: 4 });
   assert.throws(() => createService().buildPayload("Aluno", {
-    unit: "Areias", rating_reception: "not_applicable"
+    unit: "Afogados", rating_reception: "not_applicable"
   }), /notas/);
 });
 
 test("sugestão final só é enviada quando a resposta é Sim e contém justificativa", () => {
   const service = createService();
   assert.deepEqual(plain(service.buildPayload("Aluno", {
-    unit: "Areias", final_suggestion_choice: "no"
-  })), { type: "aluno", name: "Aluno anônimo", unit_id: 7 });
+    unit: "Afogados", final_suggestion_choice: "no"
+  })), { type: "aluno", name: "Aluno anônimo", unit_id: 4 });
   assert.equal(service.buildPayload("Aluno", {
-    unit: "Areias", final_suggestion_choice: "yes", final_suggestion: "Atendimento cordial"
+    unit: "Afogados", final_suggestion_choice: "yes", final_suggestion: "Atendimento cordial"
   }).final_suggestion, "Atendimento cordial");
 });
 
@@ -104,9 +104,10 @@ test("perfil, unidade, nome de funcionário e notas inválidos são rejeitados",
   const service = createService();
   assert.throws(() => service.buildPayload("outro", student), /Perfil inválido/);
   assert.throws(() => service.buildPayload("Aluno", { unit: "Desconhecida" }), /unidade válida/);
-  assert.throws(() => service.buildPayload("Funcionário", { unit: "Areias", name: " " }), /nome/);
+  assert.throws(() => service.buildPayload("Aluno", { unit: "Areias" }), /unidade válida/);
+  assert.throws(() => service.buildPayload("Funcionário", { unit: "Afogados", name: " " }), /nome/);
   for (const rating of [0, 6, 1.5, "5"]) {
-    assert.throws(() => service.buildPayload("Aluno", { unit: "Areias", rating_reception: rating }), /notas/);
+    assert.throws(() => service.buildPayload("Aluno", { unit: "Afogados", rating_reception: rating }), /notas/);
   }
 });
 
@@ -355,6 +356,41 @@ test("outras páginas mantêm recarga da configuração na primeira visita", asy
   vm.runInNewContext(dataSource, { window, document, localStorage, sessionStorage, fetch: window.fetch, CustomEvent: class {} });
   await window.CDC.data.refreshRemote();
   assert.equal(reloads, 1);
+});
+
+test("configurações antigas e importadas não reativam a unidade retirada", () => {
+  const storage = new Map([["cdc_site_config_v4", JSON.stringify({
+    units: [{ id: "areias", active: true }, { id: "afogados", active: true }],
+    totalpass: { areias: "TP1+", afogados: "TP1+" },
+    plans: { byUnit: { areias: {}, afogados: {} } }
+  })]]);
+  const localStorage = {
+    getItem: (key) => storage.get(key) || null,
+    setItem: (key, value) => storage.set(key, value)
+  };
+  const window = {
+    CDC_DEFAULT_CONFIG: {
+      units: [{ id: "afogados", active: true }],
+      totalpass: { afogados: "TP1+" },
+      plans: { byUnit: { afogados: {} } }
+    }
+  };
+  const document = { currentScript: { getAttribute: () => "false" } };
+  vm.runInNewContext(dataSource, { window, document, localStorage });
+
+  assert.equal(window.CDC.data.unitById("areias"), null);
+  assert.equal(window.CDC.data.activeUnits().some((unit) => unit.id === "areias"), false);
+  assert.equal("areias" in window.CDC.data.get().totalpass, false);
+  assert.equal("areias" in window.CDC.data.get().plans.byUnit, false);
+
+  const saved = window.CDC.data.save({
+    units: [{ id: "areias", active: true }],
+    totalpass: { areias: "TP1+" },
+    plans: { byUnit: { areias: {} } }
+  });
+  assert.equal(saved.units.length, 0);
+  assert.equal("areias" in saved.totalpass, false);
+  assert.equal("areias" in saved.plans.byUnit, false);
 });
 
 test("página preserva campanha, acessibilidade, etapas e carregamento ordenado", () => {

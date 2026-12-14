@@ -9,7 +9,6 @@
     Object.freeze({ name: "Bomba do Hemetério", id: 6 }),
     Object.freeze({ name: "Ouro Preto", id: 2 }),
     Object.freeze({ name: "Peixinhos", id: 3 }),
-    Object.freeze({ name: "Areias", id: 7 }),
     Object.freeze({ name: "Cia Concept Casa Caiada", id: 8 })
   ]);
   const RATING_FIELDS = [

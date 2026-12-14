@@ -123,23 +123,13 @@ window.CDC_DEFAULT_CONFIG = {
       neighborhoodsServed: ["Bomba do Hemetério", "Alto José do Pinho", "Dois Unidos", "Arruda"],
       maps: "https://maps.app.goo.gl/9XnC4tkLJmyRwLpS8", lat: -8.0156, lng: -34.9039,
       image: "https://static.wixstatic.com/media/837beb_2c803543c9ed44bca7967e30d6a6b7e4~mv2.png/v1/fill/w_900,h_560,al_c,q_85,enc_auto/BOMBA.png"
-    },
-    {
-      id: "areias", name: "Areias", tier: "exclusive", active: true,
-      city: "Recife", neighborhood: "Areias - Estância",
-      address: "R. Tucunaré, 55 - Areias, Recife - PE, 50771-510",
-      phone: "(81) 98734-8391", whatsapp: "5581987348391",
-      group: 2, priceFrom: "12x R$ 99,90", matricula: "R$50,00", experimentalDays: 3,
-      neighborhoodsServed: ["Areias", "Tejipió", "Jiquiá", "Estância", "Barro"],
-      maps: "https://maps.app.goo.gl/tpCzs3X7ZokMmWkB9", lat: -8.0900, lng: -34.9250,
-      image: "https://static.wixstatic.com/media/837beb_404fa4604f4f4a49b83a89f308971e71~mv2.jpg/v1/fill/w_900,h_560,al_c,q_85,enc_auto/AREIAS.jpg"
     }
   ],
 
   /* Modalidades e convênios (base oficial) */
   modalities: ["Musculação", "Muay Thai", "Zumba", "Pilates", "Jump", "Pump", "Local", "Step", "Cross Training", "Ritbox", "Funcional", "HIIT", "Alongamento"],
   conceptExtraModalities: ["Spinning", "Yoga", "Cross", "Hyrox"],
-  totalpass: { "concept-casa-caiada": "TP4", "ouro-preto": "TP3", "peixinhos": "TP3", "avenida-norte": "TP3", "agua-fria": "TP1+", "afogados": "TP1+", "areias": "TP1+" },
+  totalpass: { "concept-casa-caiada": "TP4", "ouro-preto": "TP3", "peixinhos": "TP3", "avenida-norte": "TP3", "agua-fria": "TP1+", "afogados": "TP1+" },
   acceptsWellhub: false,
   experimental: { days: 3, conceptDays: 1, validDays: "Quarta a sexta", note: "Válida apenas de quarta a sexta, sem compromisso. Agendar até 1h antes do fechamento." },
 
@@ -254,34 +244,34 @@ window.CDC_DEFAULT_CONFIG.plans = (function () {
     { key: "basic", name: "Basic+", desc: "Flexibilidade com recorrência segura",
       price: "R$ 129,99", unit: "/mês", old: "", note: "+ R$ 50,00", featured: false, cta: "Quero o Basic+",
       badges: [{ t: "Não compromete limite", c: "green" }, { t: "Carência 30 dias", c: "blue" }],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 7 unidades", "Sem comprometer limite", "30 dias de carência"] },
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 6 unidades", "Sem comprometer limite", "30 dias de carência"] },
     { key: "vip", name: "Anual VIP", desc: "Melhor custo-benefício para acesso total",
       price: "12x R$ 109,90", unit: "", old: "R$ 1.318,80", note: "+ R$50,00", featured: true, cta: "Quero o Anual VIP",
       badges: [{ t: "Compromete limite do cartão", c: "amber" }, { t: "120 dias de carência", c: "blue" }],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 7 unidades"] },
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 6 unidades"] },
     { key: "mensal", name: "Mensal", desc: "Máxima flexibilidade",
       price: "R$ 160,00", unit: "/mês", old: "", note: "+ R$ 50,00", featured: false, cta: "Quero o Mensal",
       badges: [],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 7 unidades"] }
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a TODAS as 6 unidades"] }
   ];
   var EXCLUSIVE = [
     { key: "basic", name: "Basic+", desc: "Flexibilidade com recorrência segura",
       price: "R$ 109,99", unit: "/mês", old: "", note: "+ R$ 50,00", featured: false, cta: "Quero o Basic+",
       badges: [{ t: "Não compromete limite", c: "green" }],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 4 unidades", "Sem comprometer limite do cartão"] },
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 3 unidades", "Sem comprometer limite do cartão"] },
     { key: "vip", name: "Anual VIP", desc: "Plano anual com melhor custo-benefício",
       price: "12x R$ 99,90", unit: "", old: "R$ 1.198,80", note: "+ R$50,00", featured: true, cta: "Quero o Anual VIP",
       badges: [{ t: "Compromete limite do cartão", c: "amber" }, { t: "120 dias de carência", c: "blue" }],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 4 unidades"] },
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 3 unidades"] },
     { key: "mensal", name: "Mensal", desc: "Máxima flexibilidade",
       price: "R$ 150,00", unit: "/mês", old: "", note: "+ R$ 50,00", featured: false, cta: "Quero o Mensal",
       badges: [],
-      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 4 unidades"] }
+      features: ["Musculação livre", "Aulas coletivas", "Artes marciais", "Acesso a 3 unidades"] }
   ];
   function grp(tierLabel, included, tpl) {
     return { tierLabel: tierLabel, includedText: included, items: JSON.parse(JSON.stringify(tpl)) };
   }
-  var PREMIUM_INC = "Av. Norte, Ouro Preto, Peixinhos, Areias";
+  var PREMIUM_INC = "Av. Norte, Ouro Preto, Peixinhos";
   var EXCLUSIVE_INC = "Afogados, Água Fria, Bomba do Hemetério";
   return {
     groupsOrder: ["Premium", "Exclusive"],
@@ -289,7 +279,6 @@ window.CDC_DEFAULT_CONFIG.plans = (function () {
       "avenida-norte":      grp("Premium", PREMIUM_INC, PREMIUM),
       "ouro-preto":         grp("Premium", PREMIUM_INC, PREMIUM),
       "peixinhos":          grp("Premium", PREMIUM_INC, PREMIUM),
-      "areias":             grp("Premium", PREMIUM_INC, PREMIUM),
       "afogados":           grp("Exclusive", EXCLUSIVE_INC, EXCLUSIVE),
       "agua-fria":          grp("Exclusive", EXCLUSIVE_INC, EXCLUSIVE),
       "bomba-do-hemeterio": grp("Exclusive", EXCLUSIVE_INC, EXCLUSIVE)

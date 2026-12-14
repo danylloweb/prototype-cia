@@ -193,32 +193,6 @@
         "lat": -8.0156,
         "lng": -34.9039,
         "image": "https://static.wixstatic.com/media/837beb_2c803543c9ed44bca7967e30d6a6b7e4~mv2.png/v1/fill/w_900,h_560,al_c,q_85,enc_auto/BOMBA.png"
-      },
-      {
-        "id": "areias",
-        "name": "Areias",
-        "tier": "exclusive",
-        "active": true,
-        "city": "Recife",
-        "neighborhood": "Areias - Estância",
-        "address": "R. Tucunaré, 55 - Areias, Recife - PE, 50771-510",
-        "phone": "(81) 98943-8666",
-        "whatsapp": "558186049894",
-        "group": 2,
-        "priceFrom": "12x de R$89,99",
-        "matricula": "R$ 50,00",
-        "experimentalDays": 3,
-        "neighborhoodsServed": [
-          "Areias",
-          "Tejipió",
-          "Jiquiá",
-          "Estância",
-          "Barro"
-        ],
-        "maps": "https://maps.app.goo.gl/tpCzs3X7ZokMmWkB9",
-        "lat": -8.09,
-        "lng": -34.925,
-        "image": "https://static.wixstatic.com/media/837beb_404fa4604f4f4a49b83a89f308971e71~mv2.jpg/v1/fill/w_900,h_560,al_c,q_85,enc_auto/AREIAS.jpg"
       }
     ],
     "modalities": [
@@ -248,8 +222,7 @@
       "peixinhos": "TP3",
       "avenida-norte": "TP3",
       "agua-fria": "TP1+",
-      "afogados": "TP1+",
-      "areias": "TP1+"
+      "afogados": "TP1+"
     },
     "acceptsWellhub": false,
     "experimental": {
@@ -683,7 +656,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite",
                 "30 dias de carência"
               ]
@@ -712,7 +685,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
                
               ]
             },
@@ -740,7 +713,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem"
               ]
             }
@@ -774,7 +747,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite",
                 "30 dias de carência"
               ]
@@ -803,7 +776,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
                
               ]
             },
@@ -831,7 +804,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem"
               ]
             }
@@ -865,7 +838,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite",
                 "30 dias de carência"
               ]
@@ -894,7 +867,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
                
               ]
             },
@@ -922,98 +895,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "Cadeira de massagem"
-              ]
-            }
-          ]
-        },
-        "areias": {
-          "tierLabel": "Exclusive",
-          "includedText": "Av. Norte, Ouro Preto, Peixinhos",
-          "items": [
-            {
-              "key": "basic",
-              "name": "Basic+",
-              "desc": "Flexibilidade com recorrência segura",
-              "price": "R$ 129,99",
-              "unit": "/mês",
-              "old": "",
-              "note": "+ R$ 50,00",
-              "featured": false,
-              "cta": "Quero o Basic+",
-              "badges": [
-                {
-                  "t": "Não compromete limite",
-                  "c": "green"
-                },
-                {
-                  "t": "Carência 30 dias",
-                  "c": "blue"
-                }
-              ],
-              "features": [
-                "Musculação livre",
-                "Aulas coletivas",
-                "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
-                "Sem comprometer limite",
-                "30 dias de carência"
-              ]
-            },
-            {
-              "key": "vip",
-              "name": "Anual VIP",
-              "desc": "Melhor custo-benefício para acesso total",
-              "price": "12x de R$ 89,99",
-              "unit": "",
-              "old": "R$ 1.318,80",
-              "note": "Taxa de Matrícula R$50,00",
-              "featured": true,
-              "cta": "Quero o Anual VIP TBT",
-              "badges": [
-                {
-                  "t": "Compromete limite do cartão",
-                  "c": "amber"
-                },
-                {
-                  "t": "120 dias de carência",
-                  "c": "blue"
-                }
-              ],
-              "features": [
-                "Musculação livre",
-                "Aulas coletivas",
-                "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
-               
-              ]
-            },
-            {
-              "key": "anual-plus",
-              "name": "Anual VIP Plus",
-              "desc": "Plano anual com melhor custo-benefício",
-              "price": "12x de R$ 119,99",
-              "unit": "",
-              "old": "R$ 1.620,00",
-              "note": "Taxa de Matrícula R$50,00",
-              "featured": false,
-              "cta": "Quero o Anual VIP TBT Plus",
-              "badges": [
-                {
-                  "t": "Compromete limite do cartão",
-                  "c": "amber"
-                },
-                {
-                  "t": "120 dias de carência",
-                  "c": "blue"
-                }
-              ],
-              "features": [
-                "Musculação livre",
-                "Aulas coletivas",
-                "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem"
               ]
             }
@@ -1043,7 +925,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite do cartão"
               ]
             },
@@ -1071,7 +953,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
               ]
             },
             {
@@ -1098,7 +980,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem",
                 "Benefício de convidar um amigo por semana:"
               ]
@@ -1129,7 +1011,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite do cartão"
               ]
             },
@@ -1157,7 +1039,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
               ]
             },
             {
@@ -1184,7 +1066,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem",
                 "Benefício de convidar um amigo por semana:"
               ]
@@ -1215,7 +1097,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Sem comprometer limite do cartão"
               ]
             },
@@ -1243,7 +1125,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades"
+                "Acesso a TODAS as 6 unidades"
 
               ]
             },
@@ -1271,7 +1153,7 @@
                 "Musculação livre",
                 "Aulas coletivas",
                 "Artes marciais",
-                "Acesso a TODAS as 7 unidades",
+                "Acesso a TODAS as 6 unidades",
                 "Cadeira de massagem",
                 "Benefício de convidar um amigo por semana:"
               ]

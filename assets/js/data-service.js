@@ -9,6 +9,7 @@
    ============================================================ */
 
 (function (w) {
+  var RETIRED_UNIT_ID = "areias";
   var LS_KEY = "cdc_site_config_v4";
   var REMOTE_URL = w.CDC_REMOTE_CONFIG_URL || "https://portalvendas.academiaciadocorpo.com/public-config";
   /* O bucket S3 não responde com Access-Control-Allow-Origin, então o
@@ -35,6 +36,22 @@
       return out;
     }
     return over;
+  }
+
+  function removeRetiredUnit(cfg) {
+    if (!cfg || typeof cfg !== "object") return cfg;
+    if (Array.isArray(cfg.units)) {
+      cfg.units = cfg.units.filter(function (unit) {
+        return !unit || unit.id !== RETIRED_UNIT_ID;
+      });
+    }
+    if (cfg.totalpass && typeof cfg.totalpass === "object") {
+      delete cfg.totalpass[RETIRED_UNIT_ID];
+    }
+    if (cfg.plans && cfg.plans.byUnit) {
+      delete cfg.plans.byUnit[RETIRED_UNIT_ID];
+    }
+    return cfg;
   }
 
   function moneyBR(v) {
@@ -165,7 +182,7 @@
         if (saved) cfg = deepMerge(cfg, JSON.parse(saved));
       } catch (e) { /* ignore */ }
       if (examplePlans) cfg.plans = deepClone(examplePlans);
-      return cfg;
+      return removeRetiredUnit(cfg);
     },
 
     /* Os cards de planos sempre usam a seção plans do config de exemplo. */
@@ -219,7 +236,7 @@
       return buscar(REMOTE_URL).catch(function () {
         return REMOTE_FALLBACK_URL ? buscar(REMOTE_FALLBACK_URL) : Promise.reject();
       }).then(function (raw) {
-        var norm = normalizeRemote(raw);
+        var norm = removeRetiredUnit(normalizeRemote(raw));
         if (!norm) return;
         var str = JSON.stringify(norm);
         var prev = null;
@@ -239,6 +256,7 @@
 
     /* Salva configuração completa (admin) */
     save: function (cfg) {
+      cfg = removeRetiredUnit(cfg);
       cfg.meta = cfg.meta || {};
       cfg.meta.updatedAt = new Date().toISOString().slice(0, 10);
       cfg.meta.version = (cfg.meta.version || 0) + 1;
