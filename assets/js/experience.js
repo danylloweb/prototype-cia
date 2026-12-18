@@ -140,8 +140,8 @@
   function qesc(s) { return (s == null ? "" : String(s)).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
 
   /* ---------- Captura de lead (quiz -> painel Sales) ---------- */
-  var LEAD_DAYS = [["quarta","Quarta-feira"],["quinta","Quinta-feira"],["sexta","Sexta-feira"]];
-  var LEAD_DAY = { quarta: 3, quinta: 4, sexta: 5 };
+  var LEAD_DAYS = [["terca","Terça-feira"],["quarta","Quarta-feira"],["quinta","Quinta-feira"]];
+  var LEAD_DAY = { terca: 2, quarta: 3, quinta: 4 };
   var LEAD_TIME = { manha: "08:00", tarde: "14:00", noite: "19:00" };
   function leadDayOptionsHTML() {
     return LEAD_DAYS.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("");
